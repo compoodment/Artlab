@@ -49,6 +49,8 @@ stay in your folders.
 
 ## Licence
 
+Copyright © 2026 Artlab contributors. All rights reserved.
+
 Artlab is free to use under the [Alpha Licence](LICENSE). Get it only from this repository's releases or
 the [website's download page](https://artlab.putment.com/download/). Its bundled components keep their own
 licences: see [notices/](notices/), the same files Artlab installs in `/usr/share/doc/artlab`.
